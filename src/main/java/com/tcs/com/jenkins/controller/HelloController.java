@@ -10,6 +10,6 @@ public class HelloController {
 
     @GetMapping("/page")
     public String holme(){
-        return "Hi from Jenkins change";
+        return "Hi from Jenkins change change 2nd ";
     }
 }
